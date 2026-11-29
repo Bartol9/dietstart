@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DietStart – bezpłatna konsultacja dietetyczna online | Demo</title>
+  <meta name="description" content="DietStart – demonstracyjna strona bezpłatnej 15-minutowej konsultacji dietetycznej online. Projekt edukacyjny.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Przejdź do treści</a>
+  <div class="demo-strip">Projekt edukacyjny · fikcyjna oferta · formularz demonstracyjny</div>
+  <header class="header wrap">
+    <a class="brand" href="#main" aria-label="DietStart – początek strony"><span class="brand-mark" aria-hidden="true">D</span>DietStart<span class="dot">.</span></a>
+    <nav aria-label="Nawigacja główna"><a href="#oferta">Oferta</a><a href="#jak">Jak to działa</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">TWÓJ PIERWSZY KROK</p>
+        <h1 id="hero-title">Porozmawiaj z dietetykiem <span>online.</span></h1>
+        <p class="intro">Nie wiesz, od czego zacząć zmianę diety? Omów swoje cele żywieniowe i poznaj możliwości dalszego wsparcia.</p>
+        <p class="facts">15 minut <span>·</span> Bezpłatnie <span>·</span> Bez zobowiązań</p>
+        <a class="btn" id="cta-hero" data-cta-location="hero" href="#lead-form">Poproś o termin konsultacji <span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="hero-art" src="assets/hero.svg" alt="" width="480" height="390">
+    </section>
+    <section id="oferta" class="section offer" aria-labelledby="offer-title">
+      <p class="eyebrow">01 / OFERTA</p>
+      <h2 id="offer-title">Co zyskasz podczas rozmowy?</h2>
+      <div class="cards">
+        <article class="benefit"><span class="number">01</span><h3>Omówisz swój cel</h3><p>Porozmawiasz o tym, co chcesz zmienić w swoim odżywianiu.</p></article>
+        <article class="benefit"><span class="number">02</span><h3>Poznasz możliwości wsparcia</h3><p>Dowiesz się, jak może wyglądać dalsza współpraca.</p></article>
+        <article class="benefit"><span class="number">03</span><h3>Wygoda online</h3><p>Krótka rozmowa bez dojazdu i zobowiązań.</p></article>
+      </div>
+      <a class="btn btn-outline" id="cta-oferta" data-cta-location="oferta" href="#lead-form">Poproś o termin konsultacji <span aria-hidden="true">↗</span></a>
+    </section>
+    <section id="jak" class="section steps" aria-labelledby="steps-title">
+      <p class="eyebrow">02 / PROCES</p><h2 id="steps-title">Jak to działa?</h2>
+      <ol class="step-grid">
+        <li><span>1</span><div><h3>Wypełnij formularz</h3><p>Podaj fikcyjne dane w ramach demonstracji.</p></div></li>
+        <li><span>2</span><div><h3>Ustalenie terminu</h3><p>W rzeczywistej usłudze następowałby kontakt w sprawie terminu.</p></div></li>
+        <li><span>3</span><div><h3>Rozmowa online</h3><p>W rzeczywistej usłudze odbyłaby się krótka konsultacja.</p></div></li>
+      </ol>
+    </section>
+    <section class="section faq" aria-labelledby="faq-title">
+      <p class="eyebrow">03 / PYTANIA</p><h2 id="faq-title">Najczęstsze pytania</h2>
+      <details open><summary>Czy konsultacja jest bezpłatna?</summary><p>Tak, zgodnie z założeniami fikcyjnej oferty rozmowa wstępna jest bezpłatna.</p></details>
+      <details><summary>Czy muszę wykupić dalszą usługę?</summary><p>Nie. Rozmowa ma charakter wstępny i nie zobowiązuje do zakupu.</p></details>
+      <details><summary>Czy otrzymam pełny plan dietetyczny?</summary><p>Nie. Celem 15 minut jest omówienie potrzeb i możliwości dalszego wsparcia.</p></details>
+    </section>
+    <section class="section contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">04 / FORMULARZ DEMO</p><h2 id="contact-title">Poproś o termin konsultacji</h2><p>Sprawdź, jak działa formularz zgłoszeniowy.</p><p class="notice" id="demo-info">Użyj wyłącznie fikcyjnych danych, np. Jan i test@example.com. Dane nie zostaną wysłane ani zapisane. Nie rezerwujesz terminu.</p></div>
+      <form id="lead-form" novalidate aria-describedby="demo-info">
+        <div class="field"><label for="first-name">Imię <span>(wymagane)</span></label><input id="first-name" type="text" placeholder="Jan" required maxlength="60" autocomplete="off" aria-describedby="name-error"><p class="error" id="name-error" hidden></p></div>
+        <div class="field"><label for="email">E-mail <span>(wymagany)</span></label><input id="email" type="email" placeholder="test@example.com" required maxlength="254" autocomplete="off" aria-describedby="email-error"><p class="error" id="email-error" hidden></p></div>
+        <div class="field"><label for="contact-time">Preferowana pora kontaktu <span>(opcjonalnie)</span></label><select id="contact-time"><option value="">Bez preferencji</option><option value="morning">Rano</option><option value="afternoon">Po południu</option><option value="evening">Wieczorem</option></select></div>
+        <button class="btn" id="submit-lead" type="submit" disabled>Wyślij zgłoszenie <span aria-hidden="true">↗</span></button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+        <noscript>Włącz JavaScript, aby uruchomić demonstrację formularza.</noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer"><strong>DietStart.</strong><p>Projekt edukacyjny. W tej wersji nie działają zewnętrzne narzędzia pomiarowe. Planowane: GA4, Meta Pixel i Microsoft Clarity przez GTM, po odpowiedniej zgodzie użytkownika.</p></footer>
+</body>
+</html>
